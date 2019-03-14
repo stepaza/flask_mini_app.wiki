@@ -2,5 +2,6 @@ We assume you know your way around code. Thus, you've probably come in touch wit
 
 1) An IDE for coding in your language of choice (e.g. PyCharm for Python, IntelliJ for Java, etc.)
 2) Familiarity with Git-based code repositories
-3) Some markdown knowledge
-4) An openness to compromise
+3) Non-chaotic handling of virtual environments
+4) Some markdown knowledge
+5) An openness to compromise
