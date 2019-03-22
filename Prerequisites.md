@@ -4,5 +4,5 @@ We assume you know your way around code. Thus, you've probably come in touch wit
 2) Endeavors to stay up-to-date with your programming language of choice (Python 2 is not acceptable)
 3) Familiarity with Git-based code repositories
 4) Non-chaotic handling of virtual environments
-5) Basic markdown knowledge
+5) Basic markdown & html knowledge
 6) An openness to compromise
