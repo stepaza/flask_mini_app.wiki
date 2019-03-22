@@ -5,3 +5,4 @@ We assume you know your way around code. Thus, you've probably come in touch wit
 3) Non-chaotic handling of virtual environments
 4) Basic markdown knowledge
 5) An openness to compromise
+
