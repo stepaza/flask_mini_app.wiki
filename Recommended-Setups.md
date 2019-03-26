@@ -5,6 +5,6 @@ This section contains our strongly recommended setups for all programming langua
 ### Python
 
 | IDE | Code Documentation | Version Control | Application Deployment |
-|: ------------- |-------------| -----|-----|
+|------------- |-------------| -----|-----|
 | PyCharm | Sphinx | Git | Docker |
 
