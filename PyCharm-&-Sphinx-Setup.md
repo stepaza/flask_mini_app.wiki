@@ -4,4 +4,7 @@ This section contains detailed instructions on how to setup Sphinx in PyCharm.
 
 ---
 
-Since we expect 
+Since this setup can be a bit tricky, we'll start from scratch and assume that you're starting from an empty git repository (i.e. initiated with `git init`) in `C:/YourProject`, which currently looks like this:
+
+> .git
+
