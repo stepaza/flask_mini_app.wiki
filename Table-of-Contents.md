@@ -18,4 +18,5 @@ This example demonstrates best practices in terms of data handling, nomenclature
 - Nomenclature
 - Recommended Setups
 - Setup & Installation Instructions
+  - PyCharm & Sphinx
 - Other Tips & Tricks
