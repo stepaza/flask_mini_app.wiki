@@ -22,17 +22,41 @@ On the other hand, local variables should be specified in all_lowercase fashion.
 
 Going back to `flask_app.py`, you'll note that the dictionary specification for the `TASK` list is aligned. Why is that, you ask? That's right - because it's much easier on the eye.
 
->   This is great:
->      'id':           1,
->        'title':        u'Buy groceries',
->        'description':  u'Milk, Cheese, Pizza, Fruit, Tylenol',
->        'done':         False,
->    },
->    {
->        'id':           2,
->        'title':        u'Learn Python',
->        'description':  u'Need to find a good Python tutorial on the web',
->        'done':         False,  # recommendation: include ,
->    }
+This is great:
+
+```
+TASKS = [
+    {
+        'id':           1,
+        'title':        u'Buy groceries',
+        'description':  u'Milk, Cheese, Pizza, Fruit, Tylenol',
+        'done':         False,
+    },
+    {
+        'id':           2,
+        'title':        u'Learn Python',
+        'description':  u'Need to find a good Python tutorial on the web',
+        'done':         False,  # recommendation: include ,
+    }
+]
+```
+
+This triggers our OCD:
+```
+TASKS = [
+    {
+        'id': 1,
+        'title': u'Buy groceries',
+        'description':  u'Milk, Cheese, Pizza, Fruit, Tylenol',
+        'done': False,
+    },
+    {
+        'id': 2,
+        'title': u'Learn Python',
+        'description': u'Need to find a good Python tutorial on the web',
+        'done': False,  # recommendation: include ,
+    }
+]
+```
 
 hello
