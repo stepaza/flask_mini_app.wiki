@@ -12,5 +12,16 @@ Since this setup can be a bit tricky, we'll start from scratch and assume that y
 +-- yourproject_venv (contains all VE-relevant files, not shown)
 ```
 
-Set the Sphinx working directory to `~` via Settings > Tools > Python Integrated Tools.
+Execute **Tools > Sphinx Quickstart**. 
+
+In the menu that opens, set the Sphinx working directory to `~`.
+
+In the console that opens in PyCharm, answer all questions with the **default value** (given in `[]`), *except for the following*:
+```
+> Separate source and build directories (y/n) [n]: y
+
+> autodoc: automatically insert docstrings from modules (y/n) [n]: y  
+
+> imgmath: include math, rendered as PNG or SVG images (y/n) [n]: y # For math expressions
+```
 
