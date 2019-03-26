@@ -36,7 +36,7 @@ TASKS = [
     },
     {
         'id':           2,
-        'title':        'Find a cute french name
+        'title':        'Find a cute french name'
         'description':  'Which is better - Charlotte or Geneviève?',
         'done':         False,  # <-- We also recommend the "," 
     }
