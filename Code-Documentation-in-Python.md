@@ -10,6 +10,8 @@ If you're familiar with Sphinx - perfect! You can stop reading here and go back 
 
 To get started, have a look at the associated Flask application - it has been documented with Sphinx. And since these are rules on how you **must** do things at the IDSC rather than how you **should** do things, have a look at how you can configure Sphinx with PyCharm HERE[LINK].
 
+---
+
 Sphinx documentation supports reStructuredText formatting, for which we've provided a few examples below. 
 
 ADD DOCSTRING EXAMPLES
