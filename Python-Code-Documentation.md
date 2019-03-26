@@ -10,6 +10,10 @@ If you're familiar with Sphinx - perfect! You can stop reading here and go back 
 
 To get started, have a look at the associated Flask application - it has been documented with Sphinx. And since these are rules on how you **must** do things at the IDSC rather than how you **should** do things, have a look at how you can configure Sphinx with PyCharm HERE[LINK].
 
+The following rules apply for your Sphinx documentation:
+- If you're working with a Git-based repository for version tracking, your documentation **must be included**
+- **Do not** document your code in `Readme` files! *You may however use those files to provide an overview of the folder structure if applicable.*
+
 ---
 
 Sphinx documentation supports reStructuredText formatting, for which we've provided a few examples below. 
