@@ -19,4 +19,5 @@ This example demonstrates best practices in terms of data handling, nomenclature
 - Recommended Setups
 - Setup & Installation Instructions
   - PyCharm & Sphinx
+  - RStudio & Sphinx
 - Other Tips & Tricks
