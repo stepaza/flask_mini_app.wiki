@@ -2,7 +2,7 @@ We assume you know your way around code. Thus, you've probably come in touch wit
 
 1) An IDE for coding in your programming language of choice (e.g. PyCharm for Python, IntelliJ for Java, etc.)
 2) Familiarity with Git-based code repositories (some IDEs come with integrated Git-support)
-3) Non-chaotic handling of virtual environments
+3) Non-chaotic handling of virtual environments & packages
 4) Endeavors to stay up-to-date with your programming language of choice (Python 2 is no longer acceptable)
 5) Basic markdown & html knowledge
 6) An openness to compromise
