@@ -13,6 +13,7 @@ To get started, have a look at the associated Flask application - it has been do
 The following rules apply for your Sphinx documentation:
 - If you're working with a Git-based repository for version tracking, your documentation **must be included**. The same applies to your project's **virtual environment**.
 - **Do not** document your code in `Readme` files! *You may however use those files to provide an overview of the folder structure if applicable.*
+- Convert your documentation to **HTML** using Sphinx's `make html`. *You may additionally use the `make latex` and `make linkcheck` if you with to do so.*
 
 ---
 
