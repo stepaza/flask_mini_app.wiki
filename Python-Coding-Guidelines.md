@@ -8,10 +8,31 @@ However, we thought we'd pick out some of the most common situations and describ
 
 ### Path handling
 
-We recommend using the ``pathlib`` package (Version 3.4 *atow*), which provides an excellent toolset for storing and manipulating paths in python in cross-platform fashion. Have a look at its documentation HERE[LINK].
+We recommend using the ``pathlib`` package (Version 3.4 *atow*), which provides an excellent toolset for storing and manipulating paths in Python in cross-platform fashion. Have a look at its documentation HERE[LINK].
 
 ### Variables
 
-There's two types of variables in the associated Flask application: module-level and local variables. In an effort to keep the two apart, we recommend specifying module-level variables in ALL-UPPERCASE. 
+There's two types of variables in the associated Flask application: module-level and local variables. In an effort to make it easy on the eye, we recommend specifying module-level variables in ALL_UPPERCASE fashion. 
 
 > Example: `TASKS` variable in `flask_app.py`
+
+On the other hand, local variables should be specified in all_lowercase fashion. Have a look at any of the function definitions in `flask_functions.py` for a demonstration.
+
+### Text alignment
+
+Going back to `flask_app.py`, you'll note that the dictionary specification for the `TASK` list is aligned. Why is that, you ask? That's right - because it's much easier on the eye.
+
+>   This is great:
+>      'id':           1,
+>        'title':        u'Buy groceries',
+>        'description':  u'Milk, Cheese, Pizza, Fruit, Tylenol',
+>        'done':         False,
+>    },
+>    {
+>        'id':           2,
+>        'title':        u'Learn Python',
+>        'description':  u'Need to find a good Python tutorial on the web',
+>        'done':         False,  # recommendation: include ,
+>    }
+
+hello
