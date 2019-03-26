@@ -6,7 +6,8 @@ Welcome to the **IDSC Code of Conduct**, the template project for Data Scientist
   - R &rightarrow; ADD LINK
   - C# &rightarrow; ADD LINK
   - SQL &rightarrow; ADD LINK
-- Code Deployment
+- Code & Project Documentation
+- Deployment
 - Docker
 - Nomenclature
 - Setup & Installation Instructions
