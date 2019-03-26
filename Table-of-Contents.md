@@ -10,6 +10,8 @@ This example demonstrates best practices in terms of data handling, nomenclature
   - SQL &rightarrow; ADD LINK
 - Code Documentation
   - Python ↔️ Sphinx
+  - R ↔️ Sphinx
+  - C# ↔️ ???
 - Project Documentation
 - Deployment
 - Docker
