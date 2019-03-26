@@ -4,7 +4,7 @@ This section contains detailed instructions on how to setup Sphinx in PyCharm.
 
 ---
 
-Since this setup can be a bit tricky, we'll start from scratch and assume that you're starting from an empty git repository (i.e. initiated with `git init`) in `C:/YourProject` (from here referred to as `~`). This directory contains only a virtual environment `yourproject_venv` and is structured like this:
+Since this setup can be a bit tricky, we'll start from scratch and assume that you're starting from an empty git repository (i.e. initiated with `git init`) in `C:/YourProject` (from here referred to as `~`). This directory contains only a virtual environment folder `yourproject_venv` and is structured like this:
 
 ```
 .
@@ -20,8 +20,27 @@ In the console that opens in PyCharm, answer all questions with the **default va
 ```
 > Separate source and build directories (y/n) [n]: y
 
+> Project name: <yourprojectname>
+
 > autodoc: automatically insert docstrings from modules (y/n) [n]: y  
 
 > imgmath: include math, rendered as PNG or SVG images (y/n) [n]: y # For math expressions
 ```
+
+Your project directory should now look like this:
+```
+.
++-- .git
++-- yourproject_venv (contains all VE-relevant files, not shown)
++-- build (empty folder)
++-- source
+|-- +-- _static
+|-- +-- _templates
+|-- +-- conf.py
+|-- +-- index.rst
++-- Makefile
++-- Make.bat
+```
+
+
 
