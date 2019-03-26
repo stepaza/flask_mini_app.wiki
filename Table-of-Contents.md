@@ -9,7 +9,7 @@ This example demonstrates best practices in terms of data handling, nomenclature
   - C# &rightarrow; ADD LINK
   - SQL &rightarrow; ADD LINK
 - Code Documentation
-  - Python &rightarrow; ADD LINK
+  - Python ↔️ Sphinx
 - Project Documentation
 - Deployment
 - Docker
