@@ -2,19 +2,19 @@ This section contains our strongly recommended setups for all programming langua
 
 ---
 
-### Python
+## Python
 
 | IDE | Code Documentation | Version Control | Application Deployment |
 |------------- |-------------| -----|-----|
 | PyCharm | Sphinx | Git | Docker |
 
-### R
+## R
 
 | IDE | Code Documentation | Version Control | Application Deployment |
 |------------- |-------------| -----|-----|
 | RStudio| Sphinx | Git | ❓  |
 
-### C#
+## C#
 
 | IDE | Code Documentation | Version Control | Application Deployment |
 |------------- |-------------| -----|-----|
