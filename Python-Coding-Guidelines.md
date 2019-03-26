@@ -36,19 +36,18 @@ TASKS = [
         'id':           2,
         'title':        u'Learn Python',
         'description':  u'Need to find a good Python tutorial on the web',
-        'done':         False,  # <-- We also recommend this , :)
+        'done':         False,  # <-- We also recommend the "," 
     }
 ]
 ```
 This triggers our OCD:
 ```
-TASKS = [
-    { 'id': 1, 'title': u'Buy groceries', 
-      'description':  u'Milk, Cheese, Pizza, Fruit, Tylenol', 'done': False, },
-    { 'id': 2, 'title': u'Learn Python',
-      'description': u'Need to find a good Python tutorial on the web', 'done': False, }
-    }
-]
+TASKS = [ { 'id': 1, 'title': u'Buy groceries', 
+'description':  u'Milk, Cheese, Pizza, Fruit, Tylenol', 
+'done': False, },
+{ 'id': 2, 'title': u'Learn Python',
+'description': u'Need to find a good Python tutorial on the web', 
+'done': False, } ]
 ```
 
 hello
