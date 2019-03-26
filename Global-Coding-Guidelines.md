@@ -6,4 +6,4 @@ This section lists all rules that coders at the IDSC **must** follow, regardless
 - Tabulator "characters" consist of **_4 spaces_**. *This is also irrespective of OS.*
 - Maximum line length is **120 characters**. *PEP8 states 80 characters, but we feel that gives our code a slightly claustrophobic touch.*
 - Encoding for all files is `UTF-8`.
-- `.` is used to close full-sentence elements in lists. *Period.*
+- `.` is used to close full-sentence elements in lists. *This applies to all documents. Period.*
