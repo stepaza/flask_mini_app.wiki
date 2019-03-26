@@ -8,5 +8,5 @@ Since this setup can be a bit tricky, we'll start from scratch and assume that y
 
 ```
 .
---+.git
++-- .git
 ```
