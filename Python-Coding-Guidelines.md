@@ -10,6 +10,8 @@ However, we thought we'd pick out some of the most common situations and describ
 
 We recommend using the ``pathlib`` package (Version 3.4 *atow*), which provides an excellent toolset for storing and manipulating paths in Python in cross-platform fashion. Have a look at its documentation HERE[LINK].
 
+INLCUDE PATHLIB EXAMPLE
+
 ### Variables
 
 There's two types of variables in the associated Flask application: module-level and local variables. In an effort to make it easy on the eye, we recommend specifying module-level variables in ALL_UPPERCASE fashion. 
@@ -49,3 +51,5 @@ TASKS = [ { 'id': 1, 'title': u'Buy groceries',
 'description': u'Need to find a good Python tutorial on the web', 
 'done': False, } ]
 ```
+
+In addition to adhering to the above rules, please also adhere to the Python code documentation guidelines found HERE[LINK].
