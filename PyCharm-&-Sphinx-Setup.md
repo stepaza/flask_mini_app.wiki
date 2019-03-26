@@ -34,13 +34,42 @@ Your project directory should now look like this:
 +-- yourproject_venv (contains all VE-relevant files, not shown)
 +-- build (empty folder)
 +-- source
-|-- +-- _static
-|-- +-- _templates
+|   +-- _static    (empty folder)
+|   +-- _templates (empty folder)
+|   +-- conf.py
+|   +-- index.rst
++-- Makefile
++-- Make.bat
+```
+
+From inside `~`, run the command `make html`. This should populate the `build` folder:
+```
+.
++-- .git
++-- yourproject_venv (contains all VE-relevant files, not shown)
++-- build
+|   +-- doctrees
+|   |   +-- environment.pickle
+|   |   +-- environment.pickle
+|   +-- html
+|   |   +-- _sources
+|   |   +-- _static
+|   |   +-- .buildinfo
+|   |   +-- genindex.html
+|   |   +-- index.html
+|   |   +-- objects.inv
+|   |   +-- search.html
+|   |   +-- searchindex.js
++-- source
+|-- +-- _static    (empty folder)
+|-- +-- _templates (empty folder)
 |-- +-- conf.py
 |-- +-- index.rst
 +-- Makefile
 +-- Make.bat
 ```
+
+
 
 
 
