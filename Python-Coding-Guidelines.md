@@ -8,9 +8,10 @@ However, we thought we'd pick out some of the most common situations and describ
 
 ### Path handling
 
-hello there
+We recommend using the ``pathlib`` package (Version 3.4 *atow*), which provides an excellent toolset for storing and manipulating paths in python in cross-platform fashion. Have a look at its documentation HERE[LINK].
 
-### header 2 
+### Variables
 
-hello now
+There's two types of variables in the associated Flask application: module-level and local variables. In an effort to keep the two apart, we recommend specifying module-level variables in ALL-UPPERCASE. 
 
+> Example: `TASKS` variable in `flask_app.py`
