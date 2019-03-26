@@ -52,8 +52,8 @@ From inside `~`, run the command `make html`. This should populate the `build` f
 |   |   +-- environment.pickle
 |   |   +-- environment.pickle
 |   +-- html
-|   |   +-- _sources
-|   |   +-- _static
+|   |   +-- _sources (files not shown)
+|   |   +-- _static  (files not shown)
 |   |   +-- .buildinfo
 |   |   +-- genindex.html
 |   |   +-- index.html
