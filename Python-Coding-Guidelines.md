@@ -31,7 +31,7 @@ TASKS = [
     {
         'id':           1,
         'title':        'Buy groceries',
-        'description':  'Milk, Cheese, Pizza Ätna, Fruit, Tylenol', # Compatibility with non-ASCII characters
+        'description':  'Milk, Cheese, Pizza Ätna, Fruit, Tylenol',
         'done':         False,
     },
     {
@@ -42,7 +42,10 @@ TASKS = [
     }
 ]
 ```
-This triggers our OCD:
+
+Note that since all files are UTF-8 encoded, non-ASCII characters will not cause any problems. 
+
+In contrast, this triggers our OCD:
 ```
 TASKS = [ { 'id': 1, 'title': u'Buy groceries', 
 'description':  u'Milk, Cheese, Pizza, Fruit, Tylenol', 
