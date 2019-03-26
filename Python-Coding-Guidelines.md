@@ -49,5 +49,3 @@ TASKS = [ { 'id': 1, 'title': u'Buy groceries',
 'description': u'Need to find a good Python tutorial on the web', 
 'done': False, } ]
 ```
-
-hello
