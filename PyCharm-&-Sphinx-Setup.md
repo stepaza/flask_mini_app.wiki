@@ -12,7 +12,7 @@ Since this setup can be a bit tricky, we'll start from scratch and assume that y
 +-- yourproject_venv (contains all VE-relevant files, not shown)
 ```
 
-Make sure that `Sphinx` is installed in your viertual environment, and execute **Tools > Sphinx Quickstart**. 
+Make sure that `Sphinx` is installed in your virtual environment, and execute **Tools > Sphinx Quickstart**. 
 
 In the menu that opens, set the Sphinx working directory to `~`.
 
