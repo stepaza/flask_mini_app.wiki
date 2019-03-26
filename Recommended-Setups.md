@@ -8,3 +8,14 @@ This section contains our strongly recommended setups for all programming langua
 |------------- |-------------| -----|-----|
 | PyCharm | Sphinx | Git | Docker |
 
+### R
+
+| IDE | Code Documentation | Version Control | Application Deployment |
+|------------- |-------------| -----|-----|
+| RStudio| Sphinx | Git | ❓  |
+
+### C#
+
+| IDE | Code Documentation | Version Control | Application Deployment |
+|------------- |-------------| -----|-----|
+| Visual Studio | ❓  | Git | ❓  |
