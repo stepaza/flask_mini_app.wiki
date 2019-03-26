@@ -8,7 +8,9 @@ This example demonstrates best practices in terms of data handling, nomenclature
   - R &rightarrow; ADD LINK
   - C# &rightarrow; ADD LINK
   - SQL &rightarrow; ADD LINK
-- Code & Project Documentation
+- Code Documentation
+  - Python &rightarrow; ADD LINK
+- Project Documentation
 - Deployment
 - Docker
 - Nomenclature
