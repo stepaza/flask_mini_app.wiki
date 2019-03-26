@@ -9,5 +9,5 @@ Welcome to the IDSC Code of Conduct, the template project for Data Scientists & 
 - Code Deployment
 - Docker
 - Nomenclature
-- Setup Instructions
-- Tips & Tricks
+- Setup & Installation Instructions
+- Other Tips & Tricks
