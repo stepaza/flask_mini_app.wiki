@@ -31,13 +31,13 @@ TASKS = [
     {
         'id':           1,
         'title':        'Buy groceries',
-        'description':  'Milk, Cheese, Pizza, Fruit, Tylenol',
+        'description':  'Milk, Cheese, Pizza Ätna, Fruit, Tylenol', # Compatibility with non-ASCII characters
         'done':         False,
     },
     {
         'id':           2,
-        'title':        'Learn Python',
-        'description':  'Need to find a good Python tutorial on the web',
+        'title':        'Find a cute french name
+        'description':  'Which is better - Charlotte or Geneviève?',
         'done':         False,  # <-- We also recommend the "," 
     }
 ]
