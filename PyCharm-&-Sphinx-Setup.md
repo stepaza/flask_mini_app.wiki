@@ -9,10 +9,5 @@ Since this setup can be a bit tricky, we'll start from scratch and assume that y
 ```
 .
 +-- .git
-+-- yourproject_venv (other files not shown)
-    +-- Include (files in this folder not shown)
-    +-- Scripts (files in this folder not shown)
-    +-- Lib     (files in this folder not shown)
-    +-- pip-selfcheck.json
-    +-- pyenv.cfg
++-- yourproject_venv (contains all VE-relevant files, not shown)
 ```
