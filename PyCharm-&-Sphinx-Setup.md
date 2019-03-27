@@ -57,7 +57,22 @@ Your project directory should now look like this:
 |   +-- make.bat
 |   +-- Makefile
 ```
-> &rightarrow; We strongly suggest to change the HTML theme to `sphinx_rtd_theme` in `conf.py`
+
+Since your project working directory is in `~` but the one for Sphinx is in `~/Docs`, add the correct path to `conf.py` in the *Path setup* section:
+
+```
+# -- Path setup --------------------------------------------------------------
+
+# If extensions (or modules to document with autodoc) are in another directory,
+# add these directories to sys.path here. If the directory is relative to the
+# documentation root, use os.path.abspath to make it absolute, like shown here.
+#
+import os
+import sys
+sys.path.insert(0, os.path.abspath('..'))
+```
+
+> &rightarrow; We also strongly suggest to change the HTML theme to `sphinx_rtd_theme` in `conf.py`
 
 From inside `~/Docs`, run the command `make html`. This should populate the `build` folder:
 ```
