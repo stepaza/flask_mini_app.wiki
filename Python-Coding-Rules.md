@@ -55,4 +55,8 @@ TASKS = [ { 'id': 1, 'title': u'Buy groceries',
 'done': False, } ]
 ```
 
+### Anaconda
+
+**Do not use Anaconda for your projects**. It adds unnecessary complexity and does not add benefits to the classic Python 3.6 *atow* interpreter. *This applies for both python interpretation and the creation of virtual environments.*
+
 In addition to adhering to the above rules, please also adhere to the Python code documentation guidelines found HERE[LINK].
