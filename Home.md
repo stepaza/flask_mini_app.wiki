@@ -2,7 +2,7 @@ Welcome to the **IDSC Code of Conduct**, the template project for Data Scientist
 
 This repository demonstrates rules for data handling (sensitive and non-sensitive), security, nomenclature, code versioning, documentation and deployment. It serves as a rulebook for **all members of the IDSC**. The **Flask** application in this repository serves as a template project and adheres to all guides presented here. 
 
-We hope you read that last section carefully. It's a **rulebook**, it's not a **guideline**. In other words: if your everyday work involves writing code or dealing with sensitive data or a combination of those two, you follow these rules. 
+We hope you read that last section carefully. It's a **rulebook**, it's not a **guideline**. In other words: if your everyday work involves writing code or dealing with data (sensitive or otherwise) or a combination of those two, you follow these rules. 
 
 Now that we have your attention (and you're probably slightly intimidated), let's get started:
 
