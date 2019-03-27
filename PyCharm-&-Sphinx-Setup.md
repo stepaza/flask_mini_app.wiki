@@ -58,7 +58,7 @@ Your project directory should now look like this:
 |   +-- Makefile
 ```
 
-Since your project working directory is in `~` but the one for Sphinx is in `~/Docs`, add the correct path to `conf.py` in the *Path setup* section:
+Since your project working directory is in `~` but the one for Sphinx is in `~/Docs`, add the correct path to `conf.py` in the *Path setup* section (this part is commented out by default):
 
 ```
 # -- Path setup --------------------------------------------------------------
