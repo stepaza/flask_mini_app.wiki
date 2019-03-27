@@ -6,6 +6,8 @@ We hope you read that last section carefully. It's a **rulebook**, it's not a **
 
 > Cases where we're giving you a choice are indented.
 
+> We're also using the indent to indicate additional information not otherwise relevant to the rulebook
+
 Now that we have your attention (and you're probably slightly intimidated), let's get started:
 
 - Prerequisites
