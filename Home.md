@@ -8,7 +8,7 @@ Now that we have your attention (and you're probably slightly intimidated), let'
 
 - Prerequisites
 - Considerations for New Projects
-- Coding Guidelines:
+- Coding Rules:
   - Python &rightarrow; ADD LINK
   - R &rightarrow; ADD LINK
   - C# &rightarrow; ADD LINK
@@ -21,7 +21,7 @@ Now that we have your attention (and you're probably slightly intimidated), let'
 - Deployment
 - Docker
 - Nomenclature
-- Recommended Setups
+- Workspace Setups
 - Instructions
   - Initial Setup &rightarrow; PyCharm & Sphinx
   - Initial Setup &rightarrow; RStudio & Sphinx
