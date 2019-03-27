@@ -10,7 +10,7 @@ This section lists all rules that coders at the IDSC **must** follow, regardless
 
 ### Virtual Environments
 - Each project has its own **virtual environment**. *This may not apply to all programming languages.*
-- Virtual environments are **not** included in Git repositories. If applicable, include a `requirements.txt` file. 
+- Virtual environments are **not** included in Git repositories (add your virtual environment folder to `.gitignore`). If applicable, include a `requirements.txt` file. 
 
 ### Code Documentation
 - The function is yin, the docstring is yang. The same goes for classes. There's no such thing as a class or function without a docstring in your project.
