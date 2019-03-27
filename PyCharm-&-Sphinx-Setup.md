@@ -69,7 +69,7 @@ Since your project working directory is in `~` but the one for Sphinx is in `~/D
 #
 import os
 import sys
-sys.path.insert(0, os.path.abspath('..'))
+sys.path.insert(0, os.path.abspath('../..'))
 ```
 
 > &rightarrow; We also strongly suggest to change the HTML theme to `sphinx_rtd_theme` in `conf.py`
