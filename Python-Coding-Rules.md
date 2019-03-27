@@ -22,7 +22,7 @@ On the other hand, local variables should be specified in all_lowercase fashion.
 
 ### Code alignment
 
-Going back to `flask_app.py`, you'll note that the dictionary specification for the `TASK` list is aligned. Why is that, you ask? That's right - because it's much easier on the eye.
+Going back to `flask_app.py`, you'll note that the dictionary specification for the `TASKS` list is aligned. Why is that, you ask? That's right - because it's much easier on the eye.
 
 This is great:
 
