@@ -13,7 +13,12 @@ Since this setup can be a bit tricky, we'll start from scratch and assume that y
 +-- Docs             (manually created folder, contains all documentation)
 ```
 
-Make sure that `Sphinx` is installed in your virtual environment, and execute **Tools > Sphinx Quickstart**. 
+Make sure the following packages are installed in your virtual environment:
+
+- `Sphinx` 
+- `sphinxcontrib-napoleon`
+
+In PyCharm, execute **Tools > Sphinx Quickstart**. 
 
 In the menu that opens, set the Sphinx working directory to `~/Docs`. Note that this is *not* the same as the root directory of your project, which is in `~`.
 
@@ -72,7 +77,36 @@ import sys
 sys.path.insert(0, os.path.abspath('../..'))
 ```
 
-> &rightarrow; We also strongly suggest to change the HTML theme to `sphinx_rtd_theme` in `conf.py`
+> &rightarrow; We also strongly suggest to change the HTML theme to `sphinx_rtd_theme` in `conf.py`. You may have to install this theme with `pip install sphinx_rtd_theme`
+
+Add the *Napoleon* Sphinx extension and its settings to `conf.py`:
+```
+extensions = [
+    'sphinx.ext.autodoc',
+    'sphinx.ext.doctest',
+    'sphinx.ext.todo',
+    'sphinx.ext.coverage',
+    'sphinx.ext.mathjax',
+    'sphinx.ext.githubpages',
+    'sphinxcontrib.napoleon', #   <-- add this entry...
+]
+
+# Napoleon settings               <-- and this section
+napoleon_google_docstring = True
+napoleon_numpy_docstring = True
+napoleon_include_init_with_doc = False
+napoleon_include_private_with_doc = False
+napoleon_include_special_with_doc = False
+napoleon_use_admonition_for_examples = False
+napoleon_use_admonition_for_notes = False
+napoleon_use_admonition_for_references = False
+napoleon_use_ivar = False
+napoleon_use_param = True
+napoleon_use_rtype = True
+napoleon_use_keyword = True
+napoleon_custom_sections = None
+```
+
 
 From inside `~/Docs`, run the command `make html`. This should populate the `build` folder:
 ```
