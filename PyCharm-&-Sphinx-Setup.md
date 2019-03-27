@@ -4,7 +4,7 @@ This section contains detailed instructions on how to setup Sphinx in PyCharm.
 
 ---
 
-Since this setup can be a bit tricky, we'll start from scratch and assume that you're starting from an empty git repository (i.e. initiated with `git init`) in `C:/YourProject` (from here referred to as `~`). This directory contains only a virtual environment folder `yourproject_venv` and is structured like this:
+Since this setup can be a bit tricky, we'll start from scratch and assume that you're starting from an empty git repository (i.e. initiated with `git init`) in `C:/YourProject` (from here referred to as `~`). This directory contains only a virtual environment folder `yourproject_venv` and a folder `Docs` (let's keep code and documentation separate), and is structured like this:
 
 ```
 .
