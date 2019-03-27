@@ -4,6 +4,8 @@ This repository demonstrates rules for data handling (sensitive and non-sensitiv
 
 We hope you read that last section carefully. It's a **rulebook**, it's not a **guideline**. In other words: if your everyday work involves writing code or dealing with data (sensitive or otherwise) or a combination of those two, you follow these rules. 
 
+> Cases where we're giving you a choice are indented.
+
 Now that we have your attention (and you're probably slightly intimidated), let's get started:
 
 - Prerequisites
