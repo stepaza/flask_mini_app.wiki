@@ -13,7 +13,7 @@ This section lists all rules that coders at the IDSC **must** follow, regardless
 - Virtual environments are **not** included in Git repositories. If applicable, include a `requirements.txt` file. 
 
 ### Code Documentation
-- The function is yin, the docstring is yang. The same goes for classes. There's no such thing as a class or function without a docstring in your project. *You don't have to write a book - brevity is the source of wit, remember?*
+- The function is yin, the docstring is yang. The same goes for classes. There's no such thing as a class or function without a docstring in your project.
 - Code documentation is **not** published on readthedocs. *This is mostly because private git repositories are not compatible with auto-updates on readthedocs*.
 
 ### Language
