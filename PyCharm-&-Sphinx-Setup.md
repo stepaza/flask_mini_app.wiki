@@ -57,7 +57,7 @@ Your project directory should now look like this:
 |   +-- make.bat
 |   +-- Makefile
 ```
-> We strongly suggest to change the HTML theme to `sphinx_rtd_theme` in `conf.py`
+> &rightarrow; We strongly suggest to change the HTML theme to `sphinx_rtd_theme` in `conf.py`
 
 From inside `~/Docs`, run the command `make html`. This should populate the `build` folder:
 ```
@@ -86,5 +86,5 @@ From inside `~/Docs`, run the command `make html`. This should populate the `bui
 |   +-- Makefile
 |   +-- Make.bat
 ```
-If your folder structure looks like that, you've successfully setup Sphinx! Have a look at the associated Flask application for an example of a correct documentation setup. 
 
+If your folder structure looks like that, you've successfully setup Sphinx! Have a look at the associated Flask application and the online documentation for an example of a correct documentation setup. 
