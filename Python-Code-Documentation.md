@@ -6,7 +6,7 @@ This section covers all aspects of code documentation for Python coders at the I
 
 We've agreed to use **Sphinx** for Python code documentation using **Google-Style** Python docstrings. This requires that you add the `Napoleon` extension to your project's `conf.py` file. For details on how to do that, have a look at our [link-to-sphinxpycharmsetp] here. 
 
-The decision on docstrings has been made, we therefore ask you **not** to use any alternative docstrings. You can find a large collection of examples on the [official Sphinx documentation](http://www.sphinx-doc.org/en/1.6/ext/example_google.html).
+The decision on docstrings has been made, we therefore ask you **not** to use any alternative docstrings. You can find a large collection of examples in the [official Sphinx documentation](http://www.sphinx-doc.org/en/1.6/ext/example_google.html).
 
 If you're familiar with Sphinx - perfect! You can stop reading here and go back to your code. If that name doesn't ring a bell, *read into it*. The nice thing is that you're probably already using PyCharm as a Python-IDE, which provides built-in support for Sphinx. 
 
