@@ -59,4 +59,8 @@ TASKS = [ { 'id': 1, 'title': u'Buy groceries',
 
 **Do not use Anaconda for your projects**. It adds lots of unnecessary complexity and no benefits. There's really nothing Anaconda can do that the classic Python 3.6 interpreter (*atow*) can't. *This applies for both python interpretation and the creation of virtual environments.*
 
+-----
+
 In addition to adhering to the above rules, please also adhere to the Python code documentation guidelines found HERE[LINK].
+
+*Happy coding !*
