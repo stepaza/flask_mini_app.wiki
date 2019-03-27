@@ -47,13 +47,13 @@ Your project directory should now look like this:
 +-- .git
 +-- yourproject_venv (contains all VE-relevant files, not shown)
 +-- build (empty folder)
-+-- source
-|   +-- _static    (empty folder)
-|   +-- _templates (empty folder)
-|   +-- conf.py
-|   +-- index.rst
-+-- Makefile
-+-- Make.bat
++-- Docs
+|   +-- build          (empty folder)
+|   +-- source         (empty folder)
+|   |   +-- _static    (empty folder)
+|   |   +-- _templates (empty folder)
+|   +-- make.bat
+|   +-- Makefile
 ```
 
 From inside `~`, run the command `make html`. This should populate the `build` folder:
