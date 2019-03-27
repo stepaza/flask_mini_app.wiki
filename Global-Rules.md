@@ -9,3 +9,4 @@ This section lists all rules that coders at the IDSC **must** follow, regardless
 - `.` is used to close full-sentence elements in lists. *This applies to all documents. Period.*
 - Each project has its own **virtual environment**. *This may not apply to all programming languages.*
 - Virtual environments are **not** included in Git repositories. If applicable, include a `requirements.txt` file. 
+- Code documentation is **not** published on readthedocs. *This is mostly because private git repositories are not compatible with auto-updates on readthedocs*.
