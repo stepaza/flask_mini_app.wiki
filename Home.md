@@ -23,7 +23,7 @@ Now that we have your attention (and you're probably slightly intimidated), let'
 - Nomenclature
 - Recommended Setups
 - Instructions
-  - Setup &rightarrow; PyCharm & Sphinx
-  - Setup &rightarrow; RStudio & Sphinx
+  - Initial Setup &rightarrow; PyCharm & Sphinx
+  - Initial Setup &rightarrow; RStudio & Sphinx
   - Usage &rightarrow; Research Cluster
 - Tips & Tricks
