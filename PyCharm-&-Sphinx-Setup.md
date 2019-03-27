@@ -49,41 +49,42 @@ Your project directory should now look like this:
 +-- build (empty folder)
 +-- Docs
 |   +-- build          (empty folder)
-|   +-- source         (empty folder)
+|   +-- source
 |   |   +-- _static    (empty folder)
 |   |   +-- _templates (empty folder)
+|   |   +-- conf.py
+|   |   +-- index.rst
 |   +-- make.bat
 |   +-- Makefile
 ```
+> We strongly suggest to change the HTML theme to `sphinx_rtd_theme` in `conf.py`
 
-From inside `~`, run the command `make html`. This should populate the `build` folder:
+From inside `~/Docs`, run the command `make html`. This should populate the `build` folder:
 ```
 .
 +-- .git
 +-- yourproject_venv (contains all VE-relevant files, not shown)
-+-- build
-|   +-- doctrees
-|   |   +-- environment.pickle
-|   |   +-- environment.pickle
-|   +-- html
-|   |   +-- _sources (files not shown)
-|   |   +-- _static  (files not shown)
-|   |   +-- .buildinfo
-|   |   +-- genindex.html
-|   |   +-- index.html
-|   |   +-- objects.inv
-|   |   +-- search.html
-|   |   +-- searchindex.js
-+-- source
-|-- +-- _static    (empty folder)
-|-- +-- _templates (empty folder)
-|-- +-- conf.py
-|-- +-- index.rst
-+-- Makefile
-+-- Make.bat
++-- Docs
+|   +-- build
+|   |   +-- doctrees
+|   |   |   +-- environment.pickle
+|   |   |   +-- environment.pickle
+|   |   +-- html
+|   |   |   +-- _sources (files not shown)
+|   |   |   +-- _static  (files not shown)
+|   |   |   +-- .buildinfo
+|   |   |   +-- genindex.html
+|   |   |   +-- index.html
+|   |   |   +-- objects.inv
+|   |   |   +-- search.html
+|   |   |   +-- searchindex.js
+|   +-- source
+|   |-- +-- _static    (empty folder)
+|   |-- +-- _templates (empty folder)
+|   |-- +-- conf.py
+|   |-- +-- index.rst
+|   +-- Makefile
+|   +-- Make.bat
 ```
-
-
-
-
+If your folder structure looks like that, you've successfully setup Sphinx! Have a look at the associated Flask application for an example of a correct documentation setup. 
 
