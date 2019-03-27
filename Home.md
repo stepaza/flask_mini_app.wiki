@@ -7,6 +7,7 @@ We hope you read that last section carefully. It's a **rulebook**, it's not a **
 Now that we have your attention (and you're probably slightly intimidated), let's get started:
 
 - Prerequisites
+- Considerations for new projects
 - Coding Guidelines:
   - Python &rightarrow; ADD LINK
   - R &rightarrow; ADD LINK
