@@ -22,7 +22,8 @@ Now that we have your attention (and you're probably slightly intimidated), let'
 - Docker
 - Nomenclature
 - Recommended Setups
-- Setup & Installation Instructions
-  - PyCharm & Sphinx
-  - RStudio & Sphinx
-- Other Tips & Tricks
+- Instructions
+  - Setup &rightarrow; PyCharm & Sphinx
+  - Setup &rightarrow; RStudio & Sphinx
+  - Usage &rightarrow; Research Cluster
+- Tips & Tricks
