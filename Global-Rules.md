@@ -18,3 +18,4 @@ This section lists all rules that coders at the IDSC **must** follow, regardless
 
 ### Language
 - `.` is used to close full-sentence elements in lists. *This applies to all documents. Period.*
+- Brevity is the source of wit. *Provide maximum information with minimal text. This essentially applies to your life.*
