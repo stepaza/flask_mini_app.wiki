@@ -8,7 +8,7 @@ However, we thought we'd pick out some of the most common situations and describ
 
 ### Path handling
 
-We recommend using the ``pathlib`` package (Version 3.4 *atow*), which provides an excellent toolset for storing and manipulating paths in Python in cross-platform fashion. Have a look at its documentation HERE[LINK].
+We recommend using the ``pathlib`` package (Version 3.4 *atow*), which provides an excellent toolset for storing and manipulating paths in Python in cross-platform fashion. Have a look at its documentation [here](https://docs.python.org/3/library/pathlib.html).
 
 INLCUDE PATHLIB EXAMPLE
 
